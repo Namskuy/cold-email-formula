@@ -1,0 +1,52 @@
+# FUNNEL — Cold Email Formula Any Sales Team Can Send
+
+Campaign: u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde
+Gate: /output/entry.txt UTF-8, 1–1000 characters, not only whitespace.
+Judge: GLM pairwise on five criteria — complete copy-paste formula,
+distinct/specific/short subjects, easy opener placeholders, one
+low-friction CTA, follow-up free of leftover/jargon for any product.
+Force_Last, blind rounds (next cutoff 2026-12-16T23:10Z), deadline
+2026-12-17T23:10Z. Free entry verified live; no prior @namskuy entry.
+
+Antigravity: quota exhausted (429) until ~22 Dec — NO Antigravity
+verdict, recorded honestly; judged against brief, winner patterns and
+formula winners. No Gemini/GLM/Dahl judging route used. Bismillah.
+
+## Selection
+
+Funnel 12 → 6 → 3 → 1. Winner: "Trigger + Pain-Math + One-Word Reply",
+beating BAB+Proof 5-0 and Permission+Teardown 4.5-0.5 in internal
+pairwise judging on the five published criteria. Studied formula
+winners (dense, clear placeholders, numbers/thresholds, proof/check,
+zero filler) without copying their text.
+
+Structure shipped (981 characters):
+- Four subject angles: trigger→pain, team cut pain, metric X→Y,
+  saw-trigger. Each ≤6 words once filled, each distinct.
+- Opener: a <30-day trigger with filled examples (hired 3 AEs /
+  opened EU / launched a product) tied to a quantified pain
+  (6h/wk of manual work).
+- Proof: similar team, metric X→Y in Z days, mechanism in 5 words,
+  plus a negative slot (no rip-and-replace / extra headcount).
+- CTA: reply "send" for a 3-step teardown, explicitly no call.
+- Follow-up day 3: reply "no" to stop, "send" for the teardown.
+- Rules block: fill placeholders (subjects take nouns), delete labels
+  and unpicked subjects, ≤75 words, no link/attachment in email 1,
+  trigger <30 days, numbers only if provable, subject ≤6 words,
+  one decision only, delete RULES before sending.
+
+## Original twist
+
+One-word two-way exit: the same word "send" works in the CTA and the
+follow-up, and "no" ends the sequence. The prospect never faces an
+open-ended choice, so replying costs one word either way — the
+dimension this beats generic templates on is consequence-free reply
+friction, while keeping proof, trigger and pain-math concrete.
+
+## Verification
+
+Independent Verifier: PASS-WITH-FIXES (won 5-0 both orders against a
+strong generic alternative); its four text fixes were applied before
+finalizing at 981 characters. Known weaknesses, disclosed: needs a
+real trigger researched per prospect, proof is only as honest as the
+sender's numbers, and "teardown" leans B2B.
