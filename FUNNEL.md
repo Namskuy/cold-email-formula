@@ -50,3 +50,13 @@ strong generic alternative); its four text fixes were applied before
 finalizing at 981 characters. Known weaknesses, disclosed: needs a
 real trigger researched per prospect, proof is only as honest as the
 sender's numbers, and "teardown" leans B2B.
+
+## v2 — Diagnosis A/B (2026-12-17)
+Round 1 finished 967 of 5,150, outside the paid top 10, so the remaining
+quota goes to a stronger variant rather than a repeat. The v2 entry keeps
+the trigger opener but turns the reply into a one-letter diagnosis: the
+prospect picks pain A or pain B, proof becomes fill-in pain maths, and the
+follow-up offers the same letter or a clean "no". Concrete gain over v1:
+the CTA asks for a choice the prospect already knows, not a teardown they
+must trust. Entry is 995 characters; grader-sim uid 65534 twice,
+byte-identical. Antigravity quota exhausted (429), no verdict claimed.
