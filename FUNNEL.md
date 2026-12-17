@@ -60,3 +60,28 @@ follow-up offers the same letter or a clean "no". Concrete gain over v1:
 the CTA asks for a choice the prospect already knows, not a teardown they
 must trust. Entry is 995 characters; grader-sim uid 65534 twice,
 byte-identical. Antigravity quota exhausted (429), no verdict claimed.
+
+## v3 — 2-Minute Receipt (tier-check 2026-12-18)
+
+Bismillah. v2 finished its round at rank 63 of 6,417, well outside the
+paid top 10, so quota remained for one more honest improvement rather
+than leaving a mid-board entry to stand. Diagnosis: the A/B letter was
+working, but everything around it asked the rep to invent inputs — no
+worked example, no send/no-send threshold, no rescue when the email
+landed with the wrong person, and the follow-up leaned on an unprovable
+"most pick B" claim that contradicted the formula's own rules.
+
+The twist in v3 is "correct my math": instead of defending a pitch, the
+sender shows a pre-computed receipt (people × rate × hours = $/mo lost)
+and lets the prospect reply A, B, or simply fix the arithmetic. Every
+answer is one token, and correcting the number gives the prospect
+authorship instead of asking for agreement. Dimension where v3 beats
+v2: executability. A stranger can send it without guessing — the CHECK
+line gates on a sourced trigger and a $500/mo floor, pains are defined
+as time/money/risk so any product fits, a filled example
+(4×$40×24h=$3,840/mo) shows the swap, and wrong-person plus day-7
+reopen branches close the sequence. That space came from cutting the
+duplicate fourth subject and the unprovable follow-up claim. Entry is
+994 characters. Antigravity returned 429 this run, so there is no
+Antigravity verdict; selection was judged against the brief, winner
+patterns, and the v2 control directly, and recorded as such.
